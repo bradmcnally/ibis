@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ibis Help</title>
+<style>html{color-scheme:light dark}body{font:15px/1.6 -apple-system,BlinkMacSystemFont,sans-serif;margin:48px auto;padding:0 24px;max-width:700px}h1{font-size:28px}h2{font-size:19px;margin-top:32px}table{width:100%;border-collapse:collapse}td{padding:7px 0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent)}td:last-child{text-align:right;white-space:nowrap}kbd{font:inherit;font-weight:500}</style>
+</head><body>
+<h1>Ibis Help</h1>
+<p>Ibis restores scanned PDFs locally while keeping the source file unchanged.</p>
+<h2>Open, restore, and save</h2>
+<ol><li>Open a PDF or an existing Ibis project from File → Open.</li><li>Review the recommended preset and adjust paper, image, geometry, and photographs in the inspector. Switch the preview between Original, Compare, Restored, and Regions.</li><li>Use the Page menu or the canvas approval button to mark reviewed pages. Use Restore for adjustments and resets.</li><li>Choose File → Save to save a linked Ibis project. Choose File → Export PDF to write a separate restored PDF.</li></ol>
+<h2>Menu bar</h2>
+<p><strong>File:</strong> Open documents, recent files, save projects, and export.</p>
+<p><strong>Edit:</strong> Undo, redo, and find text within the PDF.</p>
+<p><strong>View:</strong> Show or hide panels, switch previews, change page layout, zoom, and filter pages.</p>
+<p><strong>Page:</strong> Navigate, select, and approve pages.</p>
+<p><strong>Restore:</strong> Presets, crop and alignment, content regions, batch adjustments, and resets.</p>
+<h2>Keyboard and pointer shortcuts</h2>
+<table>
+<tr><td>Open</td><td><kbd>⌘O</kbd></td></tr>
+<tr><td>Save project</td><td><kbd>⌘S</kbd></td></tr>
+<tr><td>Save As</td><td><kbd>⇧⌘S</kbd></td></tr>
+<tr><td>Export PDF</td><td><kbd>⌘E</kbd></td></tr>
+<tr><td>Find</td><td><kbd>⌘F</kbd></td></tr>
+<tr><td>Undo / Redo</td><td><kbd>⌘Z / ⇧⌘Z</kbd></td></tr>
+<tr><td>Approve / Mark Needs Review</td><td><kbd>⌘Return</kbd></td></tr>
+<tr><td>Navigate pages or spreads</td><td><kbd>Arrow keys</kbd></td></tr>
+<tr><td>Focus mode</td><td><kbd>Tab</kbd></td></tr>
+<tr><td>Zoom in/out</td><td><kbd>+ / −</kbd></td></tr>
+<tr><td>Fit to window</td><td><kbd>⌘0</kbd></td></tr>
+<tr><td>Zoom around pointer</td><td><kbd>⌘ + scroll</kbd></td></tr>
+<tr><td>Pan</td><td><kbd>Space + drag / middle drag</kbd></td></tr>
+<tr><td>Toggle sidebar</td><td><kbd>⌃⌘S</kbd></td></tr>
+<tr><td>Toggle inspector</td><td><kbd>⌥⌘I</kbd></td></tr>
+</table>
+<h2>Review a book</h2>
+<p>Start editing as soon as the first page appears. Cancel Analysis keeps the ready pages available. Choose Resume Analysis to continue. If you save a partial project, analysis resumes when you reopen it. Export and whole-book adjustments become available when every page is ready.</p>
+<p>Drag the Compare divider to see the effect of an adjustment. Use View → Page Layout for spreads, including an option to keep the cover separate. Press Tab to see the restored page without the panels.</p>
+<p>Use ⌘F to search the original PDF. Ibis uses existing text where available and runs local text recognition on pages without it. Faint marks and handwriting may be missed. The sidebar filter applies to both thumbnails and search results.</p>
+<p>Command-click thumbnails to select individual pages or Shift-click for a range. Use Restore to copy the active page’s adjustments to the selection. Each page keeps its own alignment, crop, and regions. Use Page to approve the selection. ⌘Return toggles approval for the active page only. Editing an approved page returns it to Needs Review.</p>
+<h2>Adjust a page</h2>
+<p>Saved presets keep tonal settings and leave geometry and regions alone. An accent-colored label means the value differs from this page’s recommendation. Double-click the label or number to reset it. Right-click to check the recommended value first.</p>
+<ul>
+<li><strong>Paper.</strong> Try Binding Shadow for a dark spine and Bleed-through for faint printing from the other side. Check pale text and punctuation before increasing Bleed-through or Dust &amp; Specks.</li>
+<li><strong>Geometry.</strong> Try Auto Straighten first. Use the guides for fine adjustments and Page Bend for mild curvature near the spine. Check the corners after rotation for clipped content.</li>
+<li><strong>Crop.</strong> Auto Crop targets thin dark scanner borders. Adjust each edge manually if needed. Turn off Preview Crop Boundary to see the final trim. Reset Crop leaves alignment intact.</li>
+<li><strong>Photographs.</strong> Use exposure, contrast, warmth, saturation, and sharpening within photo areas. Descreen softens printed dot patterns. Check fine detail at export resolution.</li>
+</ul>
+<h2>Protect photos and sketches</h2>
+<p>Choose Regions or Edit Regions. Check pale photos and borderless drawings for missed areas. Choose a treatment, then drag a rectangle over the page.</p>
+<ul>
+<li><strong>Photo (blue)</strong> protects against paper cleanup while allowing image adjustments.</li>
+<li><strong>Sketch (amber)</strong> preserves drawing detail and paper texture. At 100% protection it bypasses enhancement.</li>
+<li><strong>Paper</strong> lets cleanup reach an area that Ibis protected by mistake.</li>
+</ul>
+<p>New rectangles take precedence where they overlap. Select a region on the page or in Manual Regions and press Delete to remove it.</p>
+<h2>Save and recover edits</h2>
+<p>Keep the original PDF with your .ibis project. If it moves, select the same PDF when prompted. Ibis checks its fingerprint in the background. Wait for that check to finish before saving. Named projects autosave. Discard cancels pending changes but cannot reverse an earlier autosave. Undo history ends when you close the document.</p>
+<p>For a new project, Ibis writes a recovery draft after the fingerprint check and a short pause in editing. After an unexpected quit, choose Recover at the next file picker, then save the recovered project. Discard deletes the draft.</p>
+<h2>Export a restored PDF</h2>
+<p>Choose a longest edge in pixels or use Source estimate. Ibis estimates the largest embedded image per page, falls back to 300 dpi, and caps the result at 6,000 pixels. Choose Compact JPEG for smaller files or Lossless to avoid JPEG compression.</p>
+<p>Enable Recognize Text for Search to retain available text and recognize pages without it. Ibis reports recognition failures by page. Links, annotations, bookmarks, and metadata may be lost when the PDF is rebuilt.</p>
+<p>Size and time estimates update as pages finish. Cancel stops at the next processing checkpoint. Ibis checks the temporary PDF and page count before replacing the destination.</p>
+</body></html>
