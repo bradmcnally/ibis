@@ -2,7 +2,7 @@
 
 Ibis is a native macOS app for restoring scanned books and PDFs.
 
-![Ibis restoration workspace on macOS](Ibis.png)
+![Ibis restoration workspace on macOS](/Assets/Ibis.png)
 
 ## Quick start
 
